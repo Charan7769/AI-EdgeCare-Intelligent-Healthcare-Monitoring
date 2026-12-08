@@ -1,0 +1,6 @@
+{
+  "name": "AI EdgeCare – Intelligent Healthcare Monitoring & Edge Analytics",
+  "description": "Educational AI Edge Computing healthcare monitoring dashboard demonstrating ARDS pulse oximeter screening, blood pressure hypotension prediction, heat index analytics, and privacy-preserving cryptographic security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
